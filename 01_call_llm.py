@@ -26,7 +26,7 @@ client = OpenAI(**client_kwargs)
 # 默认使用智谱 AI GLM-4-Flash；可在 .env 中切换为其他模型
 MODEL = os.getenv("OPENAI_MODEL", "glm-4-flash")
 
-SYSTEM_PROMPT = "你是一个简洁的中文助手，回答尽量简短。"
+SYSTEM_PROMPT = "你是一个简洁的中翻英助手，每次直接输出输入的中文所对应的英文。"
 
 
 def chat_once(temperature: float, user_text: str) -> str:
